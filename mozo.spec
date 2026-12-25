@@ -5,12 +5,13 @@ Version:	1.28.0
 Release:	4
 License:	GPL v2
 Group:		X11/Applications
-Source0:	https://pub.mate-desktop.org/releases/1.28/%{name}-%{version}.tar.xz
+#Source0Download: https://github.com/mate-desktop/mozo/releases
+Source0:	https://github.com/mate-desktop/mozo/releases/download/v%{version}/%{name}-%{version}.tar.xz
 # Source0-md5:	6e162b11a093d7f1743329e40907b96f
 Patch0:		%{name}-noarch.patch
 URL:		https://wiki.mate-desktop.org/mate-desktop/applications/mozo/
 BuildRequires:	autoconf >= 2.58
-BuildRequires:	automake >= 1:1.7
+BuildRequires:	automake >= 1:1.11
 BuildRequires:	gettext-tools >= 0.19.8
 BuildRequires:	mate-menus-devel >= 1.21.0
 BuildRequires:	pkgconfig >= 1:0.21
